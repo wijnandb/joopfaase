@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joop Faase - Al 65 jaar uw specialist voor huishoudelijke apparatuur in Noordwijk. Verkoop, bezorging, installatie én reparatie. Persoonlijk advies van experts.">
+    <meta name="keywords" content="witgoed Noordwijk, electronica Noordwijk, wasmachine, koelkast, TV, Miele, Bosch, Samsung, reparatie">
+    <title>Joop Faase | Uw Elektro Specialist in Noordwijk sinds 1961</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a5f;
+            --primary-light: #2d5a8a;
+            --accent: #e85a2c;
+            --accent-hover: #d14a1f;
+            --text: #1a1a1a;
+            --text-light: #666;
+            --bg: #ffffff;
+            --bg-alt: #f8f9fa;
+            --border: #e5e7eb;
+            --success: #10b981;
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background: var(--bg);
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 0;
+            font-size: 0.875rem;
+        }
+
+        .top-bar-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .top-bar a {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .top-bar a:hover {
+            opacity: 0.9;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stars {
+            color: #fbbf24;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-light);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .mobile-menu {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 5rem 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="80" cy="20" r="40" fill="rgba(255,255,255,0.05)"/><circle cx="90" cy="80" r="30" fill="rgba(255,255,255,0.03)"/></svg>');
+            background-size: cover;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            color: #fbbf24;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .hero .btn-primary {
+            background: var(--accent);
+            font-size: 1.1rem;
+            padding: 1rem 2rem;
+        }
+
+        .hero .btn-outline {
+            border-color: white;
+            color: white;
+        }
+
+        .hero .btn-outline:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2.5rem;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .hero-feature-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .hero-feature-text {
+            font-size: 0.875rem;
+        }
+
+        .hero-feature-text strong {
+            display: block;
+            font-size: 1rem;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: var(--shadow-lg);
+            color: var(--text);
+            max-width: 400px;
+        }
+
+        .hero-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .trust-badges {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .trust-badge {
+            background: var(--bg-alt);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            text-align: center;
+            flex: 1;
+        }
+
+        .trust-badge-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .trust-badge-label {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+
+        /* USPs */
+        .usps {
+            padding: 5rem 1.5rem;
+            background: var(--bg-alt);
+        }
+
+        .usps-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.125rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .usp-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .usp-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .usp-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .usp-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+        }
+
+        .usp-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary);
+        }
+
+        .usp-card p {
+            color: var(--text-light);
+            font-size: 0.9375rem;
+        }
+
+        /* Services */
+        .services {
+            padding: 5rem 1.5rem;
+        }
+
+        .services-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            display: flex;
+            gap: 1.5rem;
+            padding: 2rem;
+            background: var(--bg-alt);
+            border-radius: 16px;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .service-card:hover h3,
+        .service-card:hover p {
+            color: white;
+        }
+
+        .service-card:hover .service-icon {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            min-width: 64px;
+            background: white;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            transition: background 0.3s;
+        }
+
+        .service-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            transition: color 0.3s;
+        }
+
+        .service-info p {
+            color: var(--text-light);
+            font-size: 0.9375rem;
+            transition: color 0.3s;
+        }
+
+        /* Products / Categories */
+        .categories {
+            padding: 5rem 1.5rem;
+            background: var(--bg-alt);
+        }
+
+        .categories-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .category-image {
+            height: 180px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .category-info {
+            padding: 1.5rem;
+        }
+
+        .category-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .category-info p {
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        /* Brands */
+        .brands {
+            padding: 4rem 1.5rem;
+            background: white;
+        }
+
+        .brands-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .brands h2 {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .brand-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            opacity: 0.7;
+        }
+
+        .brand-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text);
+            padding: 1rem 2rem;
+            background: var(--bg-alt);
+            border-radius: 8px;
+        }
+
+        /* Reviews */
+        .reviews {
+            padding: 5rem 1.5rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+
+        .reviews-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .reviews .section-header h2,
+        .reviews .section-header p {
+            color: white;
+        }
+
+        .reviews .section-header p {
+            opacity: 0.9;
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            color: var(--text);
+        }
+
+        .review-stars {
+            color: #fbbf24;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            color: var(--text);
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .review-avatar {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 1.25rem;
+        }
+
+        .review-author-info strong {
+            display: block;
+            color: var(--primary);
+        }
+
+        .review-author-info span {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        /* CTA */
+        .cta {
+            padding: 5rem 1.5rem;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .cta p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .cta .btn {
+            font-size: 1.1rem;
+            padding: 1rem 2rem;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 5rem 1.5rem;
+            background: var(--bg-alt);
+        }
+
+        .contact-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 12px;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .contact-item-info strong {
+            display: block;
+            color: var(--primary);
+        }
+
+        .contact-item-info span,
+        .contact-item-info a {
+            color: var(--text-light);
+            text-decoration: none;
+        }
+
+        .contact-item-info a:hover {
+            color: var(--accent);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Map */
+        .map {
+            height: 400px;
+            background: var(--bg-alt);
+            position: relative;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 4rem 1.5rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .footer-brand .logo span {
+            color: #fbbf24;
+        }
+
+        .footer-brand p {
+            opacity: 0.8;
+            line-height: 1.7;
+        }
+
+        .footer-section h4 {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section ul a {
+            color: white;
+            opacity: 0.8;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .footer-section ul a:hover {
+            opacity: 1;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            opacity: 0.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .social-links a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            text-decoration: none;
+            box-shadow: var(--shadow-lg);
+            z-index: 1000;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 25px 30px -5px rgba(0,0,0,0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-features {
+                justify-content: center;
+            }
+
+            .hero-image {
+                display: none;
+            }
+
+            .usp-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar-content {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 1rem;
+                gap: 1rem;
+                box-shadow: var(--shadow);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .hero {
+                padding: 3rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-features {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .usp-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .cta h2 {
+                font-size: 2rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>4.8/5 op Google (50+ reviews)</span>
+            </div>
+            <a href="tel:+31715612tried43">&#128222; 071 - 361 24 43</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">Joop<span>Faase</span></a>
+            <nav id="nav">
+                <a href="#services">Diensten</a>
+                <a href="#assortiment">Assortiment</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact" class="btn btn-primary">Vraag Advies</a>
+            </nav>
+            <button class="mobile-menu" onclick="toggleMenu()">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Al <span>65 jaar</span> uw elektro specialist in Noordwijk</h1>
+                <p>Van wasmachine tot smart TV, van persoonlijk advies tot vakkundige installatie. Wij leveren, installeren én repareren. Dat is het voordeel van een echte specialist.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Gratis Adviesgesprek</a>
+                    <a href="tel:+31713612443" class="btn btn-outline">&#128222; Bel Direct</a>
+                </div>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">&#128666;</div>
+                        <div class="hero-feature-text">
+                            <strong>Thuisbezorgd</strong>
+                            Gratis in regio
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">&#128295;</div>
+                        <div class="hero-feature-text">
+                            <strong>Installatie</strong>
+                            Door vakmensen
+                        </div>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">&#9889;</div>
+                        <div class="hero-feature-text">
+                            <strong>Reparatie</strong>
+                            Snel geholpen
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <h3>Waarom klanten voor ons kiezen</h3>
+                    <div class="trust-badges">
+                        <div class="trust-badge">
+                            <div class="trust-badge-value">65</div>
+                            <div class="trust-badge-label">Jaar ervaring</div>
+                        </div>
+                        <div class="trust-badge">
+                            <div class="trust-badge-value">4.8</div>
+                            <div class="trust-badge-label">Google score</div>
+                        </div>
+                        <div class="trust-badge">
+                            <div class="trust-badge-value">6</div>
+                            <div class="trust-badge-label">Specialisten</div>
+                        </div>
+                    </div>
+                    <p style="color: var(--text-light); font-size: 0.9375rem;">
+                        "Geen anonieme webshop, maar persoonlijk advies van mensen die weten waar ze het over hebben."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USPs -->
+    <section class="usps">
+        <div class="usps-content">
+            <div class="section-header">
+                <h2>Waarom Joop Faase?</h2>
+                <p>Wij doen wat grote ketens niet kunnen: persoonlijke service van A tot Z</p>
+            </div>
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <div class="usp-icon">&#128172;</div>
+                    <h3>Persoonlijk Advies</h3>
+                    <p>Geen verkooppraatjes, maar eerlijk advies dat past bij uw situatie en budget.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">&#128666;</div>
+                    <h3>Bezorging & Installatie</h3>
+                    <p>Wij brengen uw apparaat thuis en sluiten het vakkundig aan. Oude apparaten nemen we mee.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">&#128295;</div>
+                    <h3>Eigen Reparatieservice</h3>
+                    <p>Storing? Ons serviceteam staat klaar. Vaak dezelfde week nog geholpen.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon">&#127942;</div>
+                    <h3>65 Jaar Ervaring</h3>
+                    <p>Sinds 1961 hét adres voor huishoudelijke apparatuur in Noordwijk en omgeving.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="services-content">
+            <div class="section-header">
+                <h2>Onze Diensten</h2>
+                <p>Van advies tot installatie, van verkoop tot reparatie</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#128722;</div>
+                    <div class="service-info">
+                        <h3>Verkoop & Advies</h3>
+                        <p>Breed assortiment van A-merken. Kom langs voor vrijblijvend advies of bel ons. Wij helpen u het juiste apparaat te kiezen.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128666;</div>
+                    <div class="service-info">
+                        <h3>Bezorging aan Huis</h3>
+                        <p>Gratis bezorging in Noordwijk en de Bollenstreek. Op afspraak, op een moment dat u uitkomt.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128295;</div>
+                    <div class="service-info">
+                        <h3>Vakkundige Installatie</h3>
+                        <p>Wij installeren uw nieuwe apparaat en zorgen dat alles werkt. Uw oude apparaat nemen we direct mee.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9889;</div>
+                    <div class="service-info">
+                        <h3>Reparatieservice</h3>
+                        <p>Storing? Neem contact op. Ons serviceteam repareert alle merken, vaak binnen enkele dagen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="categories" id="assortiment">
+        <div class="categories-content">
+            <div class="section-header">
+                <h2>Ons Assortiment</h2>
+                <p>Van keukenapparatuur tot home entertainment, wij hebben het allemaal</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-image">&#129529;</div>
+                    <div class="category-info">
+                        <h3>Witgoed</h3>
+                        <p>Wasmachines, drogers, vaatwassers, koelkasten en vriezers van topmerken.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">&#128250;</div>
+                    <div class="category-info">
+                        <h3>TV & Audio</h3>
+                        <p>Smart TV's, soundbars en complete home cinema systemen.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">&#9749;</div>
+                    <div class="category-info">
+                        <h3>Koffieapparaten</h3>
+                        <p>Van volautomaat tot espressomachine. Proef het verschil.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">&#127859;</div>
+                    <div class="category-info">
+                        <h3>Keukenapparatuur</h3>
+                        <p>Inbouwovens, kookplaten, magnetrons en afzuigkappen.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">&#129518;</div>
+                    <div class="category-info">
+                        <h3>Stofzuigers</h3>
+                        <p>Zakloze, met zak of robotstofzuigers. Wij hebben ze allemaal.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">&#128161;</div>
+                    <div class="category-info">
+                        <h3>Smart Home</h3>
+                        <p>Slimme verlichting, thermostaten en meer. Wij adviseren u graag.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands">
+        <div class="brands-content">
+            <h2>Wij werken met de beste merken</h2>
+            <div class="brand-logos">
+                <div class="brand-logo">Miele</div>
+                <div class="brand-logo">Bosch</div>
+                <div class="brand-logo">Samsung</div>
+                <div class="brand-logo">LG</div>
+                <div class="brand-logo">Loewe</div>
+                <div class="brand-logo">Philips</div>
+                <div class="brand-logo">Smeg</div>
+                <div class="brand-logo">Siemens</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="reviews-content">
+            <div class="section-header">
+                <h2>Wat onze klanten zeggen</h2>
+                <p>Meer dan 50 beoordelingen met gemiddeld 4.8 uit 5 sterren</p>
+            </div>
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Uitstekende service! Wasmachine besteld, volgende dag geleverd en geïnstalleerd. Oude machine direct meegenomen. Zo hoort het!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">M</div>
+                        <div class="review-author-info">
+                            <strong>Marieke V.</strong>
+                            <span>Noordwijk</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Al jaren klant. Eerlijk advies, goede producten en als er iets is, zijn ze er meteen. Veel beter dan die grote webshops."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">P</div>
+                        <div class="review-author-info">
+                            <strong>Peter de J.</strong>
+                            <span>Noordwijkerhout</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Nieuwe TV gekocht met goed advies. Thuis geleverd en helemaal ingesteld. Prettig dat je nog ergens terecht kunt voor service!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">A</div>
+                        <div class="review-author-info">
+                            <strong>Anna K.</strong>
+                            <span>Katwijk</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Nieuw huis in Noordwijk?</h2>
+            <p>Met 4.000+ nieuwe woningen in aanbouw komt er veel apparatuur bij. Wij helpen u met een compleet advies en scherpe pakketdeals.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Gratis Adviesgesprek</a>
+                <a href="tel:+31713612443" class="btn btn-secondary">&#128222; 071 - 361 24 43</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <div class="contact-info">
+                <h2>Neem Contact Op</h2>
+                <p>Kom langs in onze winkel, bel ons, of laat een bericht achter. Wij reageren binnen 24 uur.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">&#128205;</div>
+                        <div class="contact-item-info">
+                            <strong>Bezoek onze winkel</strong>
+                            <span>Prins Bernhardstraat 90, 2202 LR Noordwijk</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">&#128222;</div>
+                        <div class="contact-item-info">
+                            <strong>Bel ons</strong>
+                            <a href="tel:+31713612443">071 - 361 24 43</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">&#128231;</div>
+                        <div class="contact-item-info">
+                            <strong>E-mail</strong>
+                            <a href="mailto:info@joopfaase.nl">info@joopfaase.nl</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">&#128337;</div>
+                        <div class="contact-item-info">
+                            <strong>Openingstijden</strong>
+                            <span>Ma-Vr: 9:00-18:00 | Za: 9:00-17:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Vraag vrijblijvend advies aan</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Uw naam</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mailadres</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefoonnummer</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Onderwerp</label>
+                        <select id="subject" name="subject">
+                            <option value="">Selecteer een onderwerp</option>
+                            <option value="advies">Advies over een product</option>
+                            <option value="offerte">Offerte aanvragen</option>
+                            <option value="reparatie">Reparatie aanmelden</option>
+                            <option value="anders">Anders</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Uw bericht</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Verstuur Bericht</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2444.8!2d4.4445!3d52.2369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c6f0c0c0c0c0%3A0x0!2sPrins%20Bernhardstraat%2090%2C%202202%20LR%20Noordwijk!5e0!3m2!1snl!2snl!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Joop<span>Faase</span></a>
+                    <p>Al 65 jaar uw elektro specialist in Noordwijk. Persoonlijk advies, vakkundige installatie en snelle reparatieservice.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Diensten</h4>
+                    <ul>
+                        <li><a href="#services">Verkoop & Advies</a></li>
+                        <li><a href="#services">Bezorging</a></li>
+                        <li><a href="#services">Installatie</a></li>
+                        <li><a href="#services">Reparatie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Assortiment</h4>
+                    <ul>
+                        <li><a href="#assortiment">Witgoed</a></li>
+                        <li><a href="#assortiment">TV & Audio</a></li>
+                        <li><a href="#assortiment">Keukenapparatuur</a></li>
+                        <li><a href="#assortiment">Smart Home</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+31713612443">071 - 361 24 43</a></li>
+                        <li><a href="mailto:info@joopfaase.nl">info@joopfaase.nl</a></li>
+                        <li><a href="#contact">Contactformulier</a></li>
+                        <li><a href="https://wa.me/31713612443">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Joop Faase B.V. Alle rechten voorbehouden.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Instagram">&#128247;</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/31713612443" class="whatsapp-float" title="WhatsApp ons">&#128172;</a>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav').classList.toggle('active');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu
+                    document.getElementById('nav').classList.remove('active');
+                }
+            });
+        });
+
+        // Form submission (placeholder)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Bedankt voor uw bericht! Wij nemen zo snel mogelijk contact met u op.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
